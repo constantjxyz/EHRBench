@@ -22,10 +22,19 @@ The toolkit supports:
 
 ## Figures
 
-This repo includes two paper figures under `assets/`:
+> GitHub may not render PDFs inline in all views. If the previews below do not display, click the links to open the PDFs.
 
-- `assets/figure1.pdf`: EHRBench overview (raw structured EHR → construction pipeline → benchmarking & analysis)
-- `assets/figure2.pdf`: end-to-end construction pipeline (preprocess → template generation with EHR-LLM-KB → QA instantiation)
+### Figure 1: EHRBench Overview
+[Open `assets/figure1.pdf`](assets/figure1.pdf)
+
+<embed src="assets/figure1.pdf" type="application/pdf" width="100%" height="600px" />
+
+### Figure 2: End-to-end Construction Pipeline
+[Open `assets/figure2.pdf`](assets/figure2.pdf)
+
+<embed src="assets/figure2.pdf" type="application/pdf" width="100%" height="600px" />
+
+nstruction pipeline (preprocess → template generation with EHR-LLM-KB → QA instantiation)
 
 ---
 
@@ -159,7 +168,3 @@ python run_open_qa_gen_pipeline.py
 ```
 
 ---
-
-## Citation
-
-If you use EHRBench in academic work, please cite the corresponding paper/preprint (add BibTeX here).

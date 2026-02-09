@@ -17,9 +17,9 @@ class PipelineConfig:
         # ===================================================================
         self.start = 0
         self.end = 1
-        self.task = TASK  # 选择: prognosis/diagnosis/prescription
-        self.run_idx = list(range(self.start, self.end))  # 处理哪些样本（索引列表）
-        self.debug = False  # 调试模式
+        self.task = TASK 
+        self.run_idx = list(range(self.start, self.end))  
+        self.debug = False  
         self.dataset = DATASET
         
         # ===================================================================
