@@ -24,7 +24,7 @@ The toolkit supports:
 ## Figures
 
 ### Figure 1: EHRBench Overview
-<img src="assets/figure1.png" alt="EHRBench overview" width="900"/>
+<img src="assets/figure1.png" alt="EHRBench overview" width="700"/>
 
 ### Figure 2: End-to-end Construction Pipeline
 <img src="assets/figure2.png" alt="EHRBench construction pipeline" width="900"/>
