@@ -20,21 +20,15 @@ The toolkit supports:
 
 ---
 
+
 ## Figures
 
-> GitHub may not render PDFs inline in all views. If the previews below do not display, click the links to open the PDFs.
-
 ### Figure 1: EHRBench Overview
-[Open `assets/figure1.pdf`](assets/figure1.pdf)
-
-<embed src="assets/figure1.pdf" type="application/pdf" width="100%" height="600px" />
+<img src="assets/figure1.png" alt="EHRBench overview" width="900"/>
 
 ### Figure 2: End-to-end Construction Pipeline
-[Open `assets/figure2.pdf`](assets/figure2.pdf)
+<img src="assets/figure2.png" alt="EHRBench construction pipeline" width="900"/>
 
-<embed src="assets/figure2.pdf" type="application/pdf" width="100%" height="600px" />
-
-nstruction pipeline (preprocess → template generation with EHR-LLM-KB → QA instantiation)
 
 ---
 
