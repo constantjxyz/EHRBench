@@ -1,0 +1,12 @@
+bert_score==0.3.13
+langchain_core==1.2.9
+numpy==1.24.2
+openai==2.17.0
+pandas==2.0.3
+polars==1.37.1
+pydantic==1.10.19
+pyhealth==2.0.0
+Requests==2.32.5
+torch==2.6.0+cu118
+tqdm==4.65.0
+transformers==4.57.6
