@@ -78,7 +78,7 @@ class KnowledgeBase:
         return out
 
     def _init_semmed_predicates(self):
-        if self.task == "prescription":
+        if self.task == "treatment":
             self.pos_checks = [
                 ("strong", self._clean_preds(REL_SETS.get("usage", set())))
             ]
@@ -135,7 +135,7 @@ class KnowledgeBase:
         log(f"Resolving {len(to_query)} new CUIs (cache: {len(self.cui_cache)} total)", level="INFO")
 
         # 1) local exact lookup (vectorized)
-        if is_drug_batch and self.task == "prescription":
+        if is_drug_batch and self.task == "treatment":
             local = self._local_lookup_terms(to_query, drugbank_only=True)
             missing = [t for t in to_query if not local.get(t)]
             if missing:
@@ -146,8 +146,8 @@ class KnowledgeBase:
         else:
             local = self._local_lookup_terms(to_query, drugbank_only=False)
             missing = [t for t in to_query if not local.get(t)]
-            # prescription: if normal local miss, try drugbank local too (match your old fallback)
-            if missing and self.task == "prescription":
+            # treatment: if normal local miss, try drugbank local too (match your old fallback)
+            if missing and self.task == "treatment":
                 local_db = self._local_lookup_terms(missing, drugbank_only=True)
                 for k, v in local_db.items():
                     if v:
@@ -165,11 +165,11 @@ class KnowledgeBase:
             log(f"API fallback for {len(missing)} terms...", level="INFO")
             for i, ent in enumerate(missing):
                 cui = None
-                if is_drug_batch and self.task == "prescription":
+                if is_drug_batch and self.task == "treatment":
                     cui = query_umls_api_cui_drugbank(ent, self.umls_key) or query_umls_api_cui(ent, self.umls_key)
                 else:
                     cui = query_umls_api_cui(ent, self.umls_key)
-                    if (not cui) and self.task == "prescription":
+                    if (not cui) and self.task == "treatment":
                         cui = query_umls_api_cui_drugbank(ent, self.umls_key)
 
                 self.cui_cache[ent] = cui
@@ -207,7 +207,7 @@ class KnowledgeBase:
         )
 
         # compute strength rank
-        if self.task == "prescription":
+        if self.task == "treatment":
             strong = list(self.pos_checks[0][1])
             j = j.with_columns(
                 pl.when(pl.col("PRED_CLEAN").is_in(strong)).then(pl.lit(3)).otherwise(pl.lit(None)).alias("rank")
@@ -301,7 +301,7 @@ def verify_relations_with_kb(
             e2 = rel.get("entity_2")
             if e1:
                 all_entities.add(e1)
-                if kb.task == "prescription" and rel.get("relation") == "drug_treat":
+                if kb.task == "treatment" and rel.get("relation") == "drug_treat":
                     drug_entities.add(e1)
             if e2:
                 all_entities.add(e2)

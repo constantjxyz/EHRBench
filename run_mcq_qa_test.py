@@ -21,6 +21,12 @@ from utils.eval.eval_mcq_qa import EvalPerQuestion, save_test_reports
 
 LETTERS = ["A", "B", "C", "D", "E", "F"]
 START_TIME = time.time()
+# import debugpy
+# if os.environ.get("DEBUG", "0") == "1":
+#     import debugpy
+#     debugpy.listen(("0.0.0.0", 58370))
+#     print("Waiting for debugger attach...")
+#     debugpy.wait_for_client()
 
 def print_cfg(cfg: Any, title: str = "PIPELINE CONFIG") -> None:
     """
@@ -116,7 +122,7 @@ def load_jsonl_meta_and_questions(path: str, cfg: PipelineConfig) -> Tuple[Optio
 
     idx = 0  # counts only question records (same as your original load)
     with open(path, "r") as f:
-        for line in f:
+        for line_no, line in enumerate(f, start=1):
             if not line.strip():
                 continue
             obj = json.loads(line)
@@ -130,6 +136,13 @@ def load_jsonl_meta_and_questions(path: str, cfg: PipelineConfig) -> Tuple[Optio
                 continue
 
             if cfg.in_range(idx):
+                # Use line number as stable fallback ids if missing
+                if not obj.get("sample_id"):
+                    obj["sample_id"] = f"{line_no}"
+                if not obj.get("question_id"):
+                    obj["question_id"] = f"{line_no}"
+                if not (obj.get("base_question_id") or obj.get("base_qid")):
+                    obj["base_question_id"] = f"{line_no}"
                 qas.append(obj)
                 if cfg.max_samples and len(qas) >= cfg.max_samples:
                     break
@@ -433,26 +446,26 @@ def build_arg_parser() -> argparse.ArgumentParser:
     )
 
     # Common overrides you asked for
-    p.add_argument("--task", type=str, default=None, choices=["prognosis", "diagnosis", "prescription", "treatment"])
+    p.add_argument("--task", type=str, default=None, choices=["prognosis", "diagnosis", "treatment", "treatment"])
     p.add_argument("--model_name", type=str, default=None,)
     p.add_argument("--model_path", type=str, default=None, help="Override model_path directly (higher priority than --model_name).")
     p.add_argument("--qa_file", type=str, default=None,
                    help='Path to version1.jsonl (used as base; other versions resolved by replacing "version1").')
 
-    p.add_argument("--result_dir", type=str, default=None, help="Root result dir (cfg.result_dir).")
-    p.add_argument("--prefix", type=str, default=None, help="Output subdir prefix (cfg.prefix).")
+    p.add_argument("--result_dir", type=str, default='./', help="Root result dir (cfg.result_dir).")
+    p.add_argument("--prefix", type=str, default='try', help="Output subdir prefix (cfg.prefix).")
 
     # Optional but often handy
-    p.add_argument("--choice_type", type=str, default=None, choices=["4choice", "5choice", "6choice"],
+    p.add_argument("--choice_type", type=str, default="4choice", choices=["4choice", "5choice", "6choice"],
                    help="If set, only evaluate this question_type; if None, infer/run all in file.")
-    p.add_argument("--start", type=int, default=None)
-    p.add_argument("--end", type=int, default=None)
+    p.add_argument("--start", type=int, default=0)
+    p.add_argument("--end", type=int, default=10)
     p.add_argument("--max_samples", type=int, default=None)
 
     p.add_argument("--qa_test_batch", type=int, default=None)
     p.add_argument("--max_repeat", type=int, default=None)
 
-    p.add_argument("--max_new_tokens", type=int, default=None)
+    p.add_argument("--max_new_tokens", type=int, default=128)
     p.add_argument("--do_sample", action="store_true", help="Enable sampling (sets do_sample=True).")
     p.add_argument("--temperature", type=float, default=None)
     p.add_argument("--top_p", type=float, default=None)

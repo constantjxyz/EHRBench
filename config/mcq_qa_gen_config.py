@@ -1,9 +1,9 @@
 # qa_gen_config.py
 from typing import List, Optional, Literal, Set
 
-TASK = "prescription"
+TASK = "treatment"
 Q_FILE = "run_0_2_pres"
-TaskType = Literal["prognosis", "diagnosis", "prescription"]
+TaskType = Literal["prognosis", "diagnosis", "treatment"]
 class PipelineConfig:
     """
     Unified config for MCQ QA generation pipeline.

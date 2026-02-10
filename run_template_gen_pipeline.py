@@ -330,7 +330,7 @@ Examples:
 
     p.add_argument(
         "--task",
-        choices=["prognosis", "diagnosis", "prescription"],
+        choices=["prognosis", "diagnosis", "treatment"],
         help="Task type"
     )
     p.add_argument(

@@ -8,7 +8,7 @@ from typing import List, Dict, Any, Optional
 from prompting.prompts.relation_extraction_prompt import (
     PROGNOSIS_INSTRUCTION,
     DIAGNOSIS_INSTRUCTION,
-    PRESCRIPTION_INSTRUCTION
+    TREATMENT_INSTRUCTION
 )
 from prompting.runner import run_instruction_prompt
 from utils.parse.parse_template import parse_relation_output, dedup_relations, finalize_relations
@@ -20,7 +20,7 @@ def _get_instruction(task: str) -> str:
     instructions = {
         "prognosis": PROGNOSIS_INSTRUCTION,
         "diagnosis": DIAGNOSIS_INSTRUCTION,
-        "prescription": PRESCRIPTION_INSTRUCTION
+        "treatment": TREATMENT_INSTRUCTION
     }
     if task not in instructions:
         raise ValueError(f"Unknown task: {task}")
@@ -55,7 +55,7 @@ def _extract_single_attempt(
             print(f"[Attempt {attempt}] Raw output:\n{raw}...")
 
         # Early stop if we already have enough successful parses/relations
-        allowed_rels = {"procedure_treat", "drug_treat"} if task == "prescription" else None
+        allowed_rels = {"procedure_treat", "drug_treat"} if task == "treatment" else None
         parsed = parse_relation_output(raw, max_tries=5, allowed_relations=allowed_rels)
 
         if parsed is None:

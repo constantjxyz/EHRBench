@@ -131,13 +131,13 @@ TASK SPECIFIC REQUIREMENTS
 """
 
 
-PRESCRIPTION_QA_TASK_SPECIFIC = f"""
+TREATMENT_QA_TASK_SPECIFIC = f"""
 ====================
 TASK SPECIFIC REQUIREMENTS
 ====================
 1. Task scope: SAME VISIT TREATMENT
 - This is a SAME-VISIT treatment question.
-- Relations are: ONE prescription/procedure entity_1 -> ONE same-visit diagnosis entity_2.
+- Relations are: ONE treatment/procedure entity_1 -> ONE same-visit diagnosis entity_2.
 - The correct choice MUST be "entity_1" of the primary relation_id (a treatment/drug/procedure occurring in THIS visit).
 - Question intent (conceptually): "Given the diagnoses, which treatment is likely to be prescribed in this visit?"
 2. Distractors
@@ -156,4 +156,4 @@ TASK SPECIFIC REQUIREMENTS
 
 PROGNOSIS_QA_GEN_INSTRUCTION = COMMON_QA_GEN_INSTRUCTION + JSON_OUTPUT_SCHEMA + PROGNOSIS_QA_TASK_SPECIFIC
 DIAGNOSIS_QA_GEN_INSTRUCTION = COMMON_QA_GEN_INSTRUCTION + JSON_OUTPUT_SCHEMA + DIAGNOSIS_QA_TASK_SPECIFIC
-PRESCRIPTION_QA_GEN_INSTRUCTION = COMMON_QA_GEN_INSTRUCTION + JSON_OUTPUT_SCHEMA + PRESCRIPTION_QA_TASK_SPECIFIC
+TREATMENT_QA_GEN_INSTRUCTION = COMMON_QA_GEN_INSTRUCTION + JSON_OUTPUT_SCHEMA + TREATMENT_QA_TASK_SPECIFIC

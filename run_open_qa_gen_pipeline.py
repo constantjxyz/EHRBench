@@ -16,7 +16,7 @@ from config.open_qa_gen_config import PipelineConfig
 from prompting.prompts.open_qa_gen_prompt import (
     PROGNOSIS_OPEN_QA_REASON_PROMPT,
     DIAGNOSIS_OPEN_QA_REASON_PROMPT,
-    PRESCRIPTION_OPEN_QA_REASON_PROMPT,
+    TREATMENT_OPEN_QA_REASON_PROMPT,
 )
 
 TaskType = Literal["prognosis", "diagnosis", "treatment"]
@@ -165,7 +165,7 @@ def _base_question(task: str, entity_2: str) -> Optional[str]:
     if task == "diagnosis":
         return f"Given the patient's diagnoses, what may lead to diagnosis of '{e2}' in the same visit? Why?"
     if task == "treatment":
-        return f"Given the patient's diagnoses, what may lead to prescription of treatment '{e2}' in the same visit? Why?"
+        return f"Given the patient's diagnoses, what may lead to treatment of treatment '{e2}' in the same visit? Why?"
     # if task == "prognosis":
     #     return f"QUESTION: Given the prior clinical history summarized above, what diagnosis is mostly like to be present or identified at the next visit? Why?"
     # if task == "diagnosis":
@@ -184,7 +184,7 @@ def _reason_prompt_by_task(task: TaskType) -> str:
     if task == "diagnosis":
         return DIAGNOSIS_OPEN_QA_REASON_PROMPT
     if task == "treatment":
-        return PRESCRIPTION_OPEN_QA_REASON_PROMPT
+        return TREATMENT_OPEN_QA_REASON_PROMPT
     raise ValueError(f"Unknown task: {task}")
 
 

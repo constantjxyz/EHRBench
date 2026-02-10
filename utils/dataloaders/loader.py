@@ -87,10 +87,10 @@ def load_event_parquets(load_dir: str) -> pd.DataFrame:
 class EHRLoader:
     """
     Clean EHR loader:
-    - Visit events split into: general / diagnosis / prescription(=prescription+procedure)
+    - Visit events split into: general / diagnosis / treatment(=treatment+procedure)
     - transform_sample_text supports task_mode:
         - diagnosis: single visit -> general + diagnosis
-        - prescription: single visit -> general + diagnosis + prescription
+        - treatment: single visit -> general + diagnosis + treatment
         - prognosis: pair -> prior(all) + next(general + diagnosis)
     """
 
@@ -186,17 +186,19 @@ class EHRLoader:
         Split events into:
           - general: everything else
           - diagnosis: event_type == 'diagnosis'
-          - prescription: event_type in {'prescription', 'procedure'}
+          - treatment: event_type in {'treatment', 'procedure', 'prescription'}
         """
-        out = {"general": [], "diagnosis": [], "prescription": []}
+        out = {"general": [], "diagnosis": [], "treatment": []}
         for ev in events or []:
             et = (ev.get("event_type") or "").lower().strip()
             if et == "diagnosis":
                 out["diagnosis"].append(ev)
-            elif et in ("prescription", "procedure"):
-                out["prescription"].append(ev)
+            elif et in ("treatment", "procedure", "prescription"):
+                out["treatment"].append(ev)
             else:
                 out["general"].append(ev)
+        # Backward-compat alias
+        out["prescription"] = out["treatment"]
         return out
 
     # =========================
@@ -222,7 +224,7 @@ class EHRLoader:
             "timestamp": row.get("timestamp"),
             "visit_attrs": visit_attrs,      # <-- general info (age/outcome/etc.) lives here
             "events_raw": events_raw,        # optional: keep for debugging
-            "events": events_split,          # general/diagnosis/prescription
+            "events": events_split,          # general/diagnosis/treatment
         }
 
     # =========================
@@ -304,11 +306,11 @@ class EHRLoader:
         """
         task_mode:
           - diagnosis: single visit -> general + diagnosis
-          - prescription: single visit -> general + diagnosis + prescription
+          - treatment: single visit -> general + diagnosis + treatment
           - prognosis: pair -> prior(all) + next(general + diagnosis)
         """
-        if task_mode not in ("diagnosis", "prescription", "prognosis"):
-            raise ValueError("task_mode must be one of: diagnosis, prescription, prognosis")
+        if task_mode not in ("diagnosis", "treatment", "prognosis"):
+            raise ValueError("task_mode must be one of: diagnosis, treatment, prognosis")
 
         s = self.samples[sample_id]
         lines = []
@@ -317,7 +319,7 @@ class EHRLoader:
         lines.append(f"PATIENT_ID:{s['patient_id']}")
         lines.append("")
 
-        if task_mode in ("diagnosis", "prescription"):
+        if task_mode in ("diagnosis", "treatment"):
             if s["mode"] != "single":
                 raise ValueError(f"task_mode={task_mode} requires a single-visit sample, got mode={s['mode']}")
 
@@ -327,18 +329,18 @@ class EHRLoader:
                 "general_events": vr["events"]["general"],
             }
             diagnosis = vr["events"]["diagnosis"]
-            prescription = vr["events"]["prescription"]
+            treatment = vr["events"].get("treatment") or vr["events"].get("prescription") or []
 
             if task_mode == "diagnosis":
                 payload = {
                     "general": general,
                     "diagnosis": diagnosis,
                 }
-            else:  # prescription
+            else:  # treatment
                 payload = {
                     "general": general,
                     "diagnosis": diagnosis,
-                    "prescription": prescription,
+                    "treatment": treatment,
                 }
 
             lines.append("VISIT_INPUT:")
@@ -355,11 +357,11 @@ class EHRLoader:
         prior = s["prior_visit"]
         nxt = s["next_visit"]
 
-        # prior: ALL info (general + diagnosis + prescription)
+        # prior: ALL info (general + diagnosis + treatment)
         prior_payload = {
             "general": {"visit_attrs": prior["visit_attrs"], "general_events": prior["events"]["general"]},
             "diagnosis": prior["events"]["diagnosis"],
-            "prescription": prior["events"]["prescription"],
+            "treatment": prior["events"].get("treatment") or prior["events"].get("prescription") or [],
         }
 
         # next: ONLY general + diagnosis
@@ -421,13 +423,15 @@ class EHRLoader:
         """
         Lighter output:
           - diagnosis: single -> general + diagnosis
-          - prescription: single -> diagnosis ONLY
-          - prognosis: pair -> prior visit ONLY (general+diagnosis+prescription), no next visit
+          - treatment: single -> diagnosis ONLY
+          - prognosis: pair -> prior visit ONLY (general+diagnosis+treatment), no next visit
         remove_diag_strings:
           - remove diagnosis events by substring matching on event string
         """
-        if task_mode not in ("diagnosis", "prescription", "prognosis"):
-            raise ValueError("task_mode must be one of: diagnosis, prescription, prognosis")
+        if task_mode not in ("diagnosis", "treatment", "prescription", "prognosis"):
+            raise ValueError("task_mode must be one of: diagnosis, treatment, prescription, prognosis")
+        if task_mode == "prescription":
+            task_mode = "treatment"
 
         s = self.samples[sample_id]
         lines = [
@@ -437,7 +441,7 @@ class EHRLoader:
             ""
         ]
         # single-visit
-        if task_mode in ("diagnosis", "prescription"):
+        if task_mode in ("diagnosis", "treatment"):
             if s["mode"] != "single":
                 raise ValueError(f"task_mode={task_mode} requires single sample, got {s['mode']}")
             vr = s["visit_record"]
@@ -450,7 +454,7 @@ class EHRLoader:
             if task_mode == "diagnosis":
                 payload = {"diagnosis": diagnosis}
                 tag = "VISIT_DIAGNOSIS:"
-            else:  # prescription -> diagnosis only
+            else:  # treatment -> diagnosis only
                 payload = {"diagnosis": diagnosis}
                 tag = "VISIT_DIAGNOSIS:"
 
@@ -469,7 +473,7 @@ class EHRLoader:
         prior_payload = {
             # "general": {"visit_attrs": prior["visit_attrs"], "general_events": prior["events"]["general"]},
             "diagnosis": prior_diag,
-            "prescription": prior["events"]["prescription"],
+            "treatment": prior["events"].get("treatment") or prior["events"].get("prescription") or [],
         }
 
         lines.append("PRIOR_VISIT:")
@@ -485,7 +489,7 @@ class EHRLoader:
         self,
         sample: Dict[str, Any],
         forbidden_events: Optional[List[str]],
-        search_scope: str = "all",   # all|diagnosis|prescription|general
+        search_scope: str = "all",   # all|diagnosis|treatment|prescription|general
         match_mode: str = "exact",   # exact|substring
     ) -> bool:
         if not forbidden_events:
@@ -554,7 +558,7 @@ class EHRLoader:
         self,
         sid: str,
         n: int,
-        category: str = "diagnosis",     # diagnosis|prescription|general|all
+        category: str = "diagnosis",     # diagnosis|treatment|prescription|general|all
         seed: Optional[int] = None,
         dedup: bool = True,
     ) -> List[str]:
@@ -593,6 +597,67 @@ class EHRLoader:
         idx = rng.choice(len(texts), size=n, replace=False)
         return [texts[i] for i in idx]
 
+if __name__ == "__main__":
+    from pathlib import Path
+    import argparse
+    CURRENT_DIR = Path(__file__).resolve().parent
+    print(CURRENT_DIR)
+    os.chdir(CURRENT_DIR)
 
+    parser = argparse.ArgumentParser(description="Smoke-check EHRLoader functions.")
+    parser.add_argument(
+        "--metadata-path",
+        default="../../demo_ehr_dataset/mimic-iii/metadata.csv",
+        help="Path to metadata CSV.",
+    )
+    parser.add_argument(
+        "--event-dir",
+        default="../../demo_ehr_dataset/mimic-iii/visit_level_events",
+        help="Directory containing event parquet chunks.",
+    )
+    parser.add_argument(
+        "--seed",
+        type=int,
+        default=0,
+        help="Random seed used in sampling checks.",
+    )
+    args = parser.parse_args()
+    loader = EHRLoader(metadata_path=args.metadata_path, event_dir=args.event_dir)
+    
+    # Check 1: build single samples
+    single_samples = loader.build_samples(mode="single")
+    assert len(single_samples) > 0, "No single samples built."
+    sid_single = single_samples[0]["sample_id"]
+    print(f"[Check] single sample_id: {sid_single}")
+    _ = loader.transform_sample_text(sid_single, task_mode="diagnosis")
+    _ = loader.transform_sample_text(sid_single, task_mode="treatment")
+    _ = loader.transform_sample_text_light(sid_single, task_mode="diagnosis")
+    _ = loader.transform_sample_text_light(sid_single, task_mode="treatment")
 
+    # Check 2: build pair samples (if any)
+    pair_samples = loader.build_samples(mode="pair")
+    if pair_samples:
+        sid_pair = pair_samples[0]["sample_id"]
+        print(f"[Check] pair sample_id: {sid_pair}")
+        _ = loader.transform_sample_text(sid_pair, task_mode="prognosis")
+        _ = loader.transform_sample_text_light(sid_pair, task_mode="prognosis")
+    else:
+        print("[Warn] No pair samples; skipping pair checks.")
 
+    # Check 3: random sample exclusion
+    single_samples = loader.build_samples(mode="single")
+    try:
+        sid_ok = loader.random_sample_excluding_forbidden_events(
+            forbidden_events=["__nonexistent_event__"],
+            mode="single",
+            search_scope="all",
+            match_mode="exact",
+            seed=args.seed,
+        )
+        print(f"[Check] random_sample_excluding_forbidden_events -> {sid_ok}")
+    except Exception as exc:
+        print(f"[Warn] random_sample_excluding_forbidden_events failed: {exc}")
+
+    # Check 4: sample event texts
+    texts = loader.sample_event_texts(sid_single, n=3, category="diagnosis", seed=args.seed)
+    print(f"[Check] sample_event_texts (diagnosis, n=3) -> {len(texts)} items")

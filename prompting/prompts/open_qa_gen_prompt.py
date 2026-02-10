@@ -51,9 +51,9 @@ TASK CONTEXT (DIAGNOSIS)
 - Focus on the relation and rationale provided; do NOT change time framing.
 """
 
-PRESCRIPTION_OPEN_QA_REASON_PROMPT = COMMON_REASON_ONLY + """
+TREATMENT_OPEN_QA_REASON_PROMPT = COMMON_REASON_ONLY + """
 ====================
-TASK CONTEXT (PRESCRIPTION)
+TASK CONTEXT (TREATMENT)
 ====================
 - Explain why entity_2 is the best answer in the setting of diagnoses leading to a treatment decision involving entity_1.
 - Focus on the relation and rationale provided; keep it neutral and grounded.

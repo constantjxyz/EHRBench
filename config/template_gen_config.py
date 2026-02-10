@@ -1,6 +1,6 @@
 from typing import Tuple
 
-# prognosis / diagnosis / prescription
+# prognosis / diagnosis / treatment
 TASK = "prognosis"
 DATASET = "mimic-iii"
 
@@ -103,7 +103,7 @@ class PipelineConfig:
 
     def get_semmed_paths(self) -> Tuple[str, str, str]:
         """Return SemMed file paths based on the current task."""
-        if self.task == "prescription":
+        if self.task == "treatment":
             return (
                 self.semmed_usage,
                 self.semmed_sentence_usage,

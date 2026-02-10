@@ -16,7 +16,7 @@ import numpy as np
 from prompting.prompts.base_qa_gen_prompt import (
     PROGNOSIS_QA_GEN_INSTRUCTION,
     DIAGNOSIS_QA_GEN_INSTRUCTION,
-    PRESCRIPTION_QA_GEN_INSTRUCTION
+    treatment_QA_GEN_INSTRUCTION
 )
 from prompting.runner import run_instruction_prompt
 from utils.parse.parse_template import parse_base_questions
@@ -30,7 +30,7 @@ def _get_instruction(task: str) -> str:
     instructions = {
         "prognosis": PROGNOSIS_QA_GEN_INSTRUCTION,
         "diagnosis": DIAGNOSIS_QA_GEN_INSTRUCTION,
-        "prescription": PRESCRIPTION_QA_GEN_INSTRUCTION
+        "treatment": TREATMENT_QA_GEN_INSTRUCTION
     }
     if task not in instructions:
         raise ValueError(f"Unknown task: {task}")

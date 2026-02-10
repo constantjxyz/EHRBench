@@ -1,7 +1,7 @@
 # openqa_eval_config.py
 from typing import List, Optional, Literal, Set
 from config.hf_model_path import get_model_path
-TaskType = Literal["prognosis", "diagnosis", "prescription"]
+TaskType = Literal["prognosis", "diagnosis", "treatment"]
 ChoiceType = Literal["4choice", "5choice", "6choice"]
 
 # --------- user edit here ----------

@@ -95,7 +95,7 @@ def load_openqa_jsonl(
     idx = 0
 
     with open(path, "r") as f:
-        for line in f:
+        for line_no, line in enumerate(f, start=1):
             if not line.strip():
                 continue
             obj = json.loads(line)
@@ -112,6 +112,14 @@ def load_openqa_jsonl(
             if not cfg.in_range(idx):
                 idx += 1
                 continue
+
+            # Use line number as stable fallback ids if missing
+            if not obj.get("sample_id"):
+                obj["sample_id"] = f"{line_no}"
+            if not obj.get("question_id"):
+                obj["question_id"] = f"{line_no}"
+            if not (obj.get("base_question_id") or obj.get("base_qid")):
+                obj["base_question_id"] = f"{line_no}"
 
             rows.append(obj)
             idx += 1
@@ -359,13 +367,13 @@ def evaluate_one_version_file(
 # -----------------------------
 def parse_args():
     p = argparse.ArgumentParser()
-    p.add_argument("--task", type=str, default=None, choices=["prognosis", "diagnosis", "prescription", "treatment"])
+    p.add_argument("--task", type=str, default=None, choices=["prognosis", "diagnosis", "treatment", "treatment"])
     p.add_argument("--dataset", type=str, default=None, choices=["mimic-iii", "mimic-iv", "promote"])
     p.add_argument("--model_name", type=str, default=None,)
     p.add_argument("--model_path", type=str, default=None, help="Override model_path directly (higher priority than --model_name).")
-    p.add_argument("--qa_file", type=str, default="")
+    p.add_argument("--qa_file", type=str, default=None)
     p.add_argument("--run_versions", type=str, default="")
-    p.add_argument("--out_dir", type=str, default="")
+    p.add_argument("--out_dir", type=str, default="./")
 
     p.add_argument("--max_new_tokens", type=int, default=-1)
     p.add_argument("--stop_words", type=str, default="")

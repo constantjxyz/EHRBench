@@ -1,0 +1,330 @@
+patient_id,visit_id,event_type,timestamp,attributes_json,visit_level_event_file_path
+10006,,birth,2094-03-05,"{""gender"": ""female"", ""ethnicity"": ""black""}",
+10006,142345,visit,2164-10-23T21:09:00,"{""admission_age"": 70, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""SEPSIS"", ""discharge_age"": 70, ""discharge_location"": ""HOME HEALTH CARE"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10006,,death,2165-08-12,"{""age"": 71, ""place"": ""hospital""}",
+10011,,birth,2090-06-05,"{""gender"": ""female""}",
+10011,105331,visit,2126-08-14T22:32:00,"{""admission_age"": 36, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""TRANSFER FROM HOSP/EXTRAM"", ""admission_diagnosis"": ""HEPATITIS B"", ""discharge_age"": 36, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10011,,death,2126-08-28,"{""age"": 36, ""place"": ""hospital""}",
+10013,,birth,2038-09-03,"{""gender"": ""female""}",
+10013,165520,visit,2125-10-04T23:36:00,"{""admission_age"": 87, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""TRANSFER FROM HOSP/EXTRAM"", ""admission_diagnosis"": ""SEPSIS"", ""discharge_age"": 87, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10013,,death,2125-10-07,"{""age"": 87, ""place"": ""hospital""}",
+10017,,birth,2075-09-21,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+10017,199207,visit,2149-05-26T17:19:00,"{""admission_age"": 73, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""HUMERAL FRACTURE"", ""discharge_age"": 73, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10017,,death,2152-09-12,"{""age"": 76, ""place"": ""hospital""}",
+10019,,birth,2114-06-20,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+10019,177759,visit,2163-05-14T20:43:00,"{""admission_age"": 48, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""TRANSFER FROM HOSP/EXTRAM"", ""admission_diagnosis"": ""ALCOHOLIC HEPATITIS"", ""discharge_age"": 48, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10019,,death,2163-05-15,"{""age"": 48, ""place"": ""hospital""}",
+10026,,birth,1895-05-17,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+10026,103770,visit,2195-05-17T07:39:00,"{""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""STROKE/TIA"", ""discharge_location"": ""REHAB/DISTINCT PART HOSP"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10026,,death,2195-11-24,"{""place"": ""hospital""}",
+10027,,birth,2108-01-15,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+10027,199395,visit,2190-07-13T07:15:00,"{""admission_age"": 82, ""admission_type"": ""ELECTIVE"", ""admission_location"": ""PHYS REFERRAL/NORMAL DELI"", ""admission_diagnosis"": "" MITRAL REGURGITATION;CORONARY ARTERY DISEASE\\CORONARY ARTERY BYPASS GRAFT WITH MVR  ? MITRAL VALVE REPLACEMENT /SDA"", ""discharge_age"": 82, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10027,,death,2190-09-14,"{""age"": 82, ""place"": ""hospital""}",
+10029,,birth,2061-04-10,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+10029,132349,visit,2139-09-22T10:58:00,"{""admission_age"": 78, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""SYNCOPE;TELEMETRY"", ""discharge_age"": 78, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10029,,death,2140-09-21,"{""age"": 79, ""place"": ""hospital""}",
+10032,,birth,2050-03-29,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+10032,140372,visit,2138-04-02T19:52:00,"{""admission_age"": 88, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""RIGHT HUMEROUS FRACTURE"", ""discharge_age"": 88, ""discharge_location"": ""REHAB/DISTINCT PART HOSP"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10032,,death,2138-05-21,"{""age"": 88, ""place"": ""hospital""}",
+10033,,birth,2051-04-21,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+10033,157235,visit,2132-12-05T02:46:00,"{""admission_age"": 81, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""RENAL FAILIURE-SYNCOPE-HYPERKALEMIA"", ""discharge_age"": 81, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10033,,death,2133-09-09,"{""age"": 82, ""place"": ""hospital""}",
+10035,,birth,2053-04-13,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+10035,110244,visit,2129-03-03T16:06:00,"{""admission_age"": 75, ""admission_type"": ""ELECTIVE"", ""admission_location"": ""PHYS REFERRAL/NORMAL DELI"", ""admission_diagnosis"": ""RECURRENT LEFT CAROTID STENOSIS,PRE HYDRATION"", ""discharge_age"": 75, ""discharge_location"": ""HOME"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10035,,death,2133-03-30,"{""age"": 79, ""place"": ""hospital""}",
+10036,,birth,1885-03-24,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+10036,189483,visit,2185-03-24T16:56:00,"{""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""SEPSIS"", ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10036,,death,2185-03-26,"{""place"": ""hospital""}",
+10038,,birth,2056-01-27,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+10038,111115,visit,2144-02-09T17:53:00,"{""admission_age"": 88, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""FAILURE TO THRIVE"", ""discharge_age"": 88, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10038,,death,2147-03-17,"{""age"": 91, ""place"": ""hospital""}",
+10040,,birth,2061-10-23,"{""gender"": ""female""}",
+10040,157839,visit,2147-02-23T11:43:00,"{""admission_age"": 85, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""TRANSFER FROM HOSP/EXTRAM"", ""admission_diagnosis"": ""PULMONARY EDEMA\\CATH"", ""discharge_age"": 85, ""discharge_location"": ""REHAB/DISTINCT PART HOSP"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10040,,death,2150-09-05,"{""age"": 88, ""place"": ""hospital""}",
+10042,,birth,2076-05-06,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+10042,148562,visit,2147-02-06T12:38:00,"{""admission_age"": 70, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""TRANSFER FROM HOSP/EXTRAM"", ""admission_diagnosis"": ""UNSTABLE ANGINA"", ""discharge_age"": 70, ""discharge_location"": ""HOME HEALTH CARE"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10042,,death,2150-12-03,"{""age"": 74, ""place"": ""hospital""}",
+10043,,birth,2109-04-07,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+10043,168674,visit,2185-04-14T00:23:00,"{""admission_age"": 76, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""RESPIRATORY DISTRESS"", ""discharge_age"": 76, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10043,,death,2191-02-07,"{""age"": 81, ""place"": ""hospital""}",
+10044,,birth,2071-02-11,"{""gender"": ""female""}",
+10044,124073,visit,2152-10-02T16:24:00,"{""admission_age"": 81, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""METASTATIC MELANOMA;BRAIN METASTASIS"", ""discharge_age"": 81, ""discharge_location"": ""HOME"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10044,,death,2152-10-20,"{""age"": 81, ""place"": ""hospital""}",
+10045,,birth,2061-03-25,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+10045,126949,visit,2129-11-24T00:31:00,"{""admission_age"": 68, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""FEVER"", ""discharge_age"": 68, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10045,,death,2129-12-01,"{""age"": 68, ""place"": ""hospital""}",
+10046,,birth,2141-03-15,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+10046,133110,visit,2194-07-26T23:43:00,"{""admission_age"": 53, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""BRAIN METASTASES"", ""discharge_age"": 53, ""discharge_location"": ""REHAB/DISTINCT PART HOSP"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10046,,death,2195-03-13,"{""age"": 53, ""place"": ""hospital""}",
+10056,,birth,2046-02-27,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+10056,100375,visit,2129-05-02T00:12:00,"{""admission_age"": 83, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""TRANSFER FROM HOSP/EXTRAM"", ""admission_diagnosis"": ""SEPSIS"", ""discharge_age"": 83, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10056,,death,2129-09-16,"{""age"": 83, ""place"": ""hospital""}",
+10059,,birth,2081-01-03,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+10059,142582,visit,2150-08-07T21:40:00,"{""admission_age"": 69, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""TRANSFER FROM HOSP/EXTRAM"", ""admission_diagnosis"": ""VARICEAL BLEED"", ""discharge_age"": 69, ""discharge_location"": ""HOME"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10059,122098,visit,2150-08-22T17:33:00,"{""admission_age"": 69, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""LOWER GI BLEED"", ""discharge_age"": 69, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10059,,death,2150-08-29,"{""age"": 69, ""place"": ""hospital""}",
+10061,,birth,2031-05-19,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+10061,145203,visit,2107-01-16T11:33:00,"{""admission_age"": 75, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""TRANSFER FROM HOSP/EXTRAM"", ""admission_diagnosis"": ""CHEST PAIN/ CATH"", ""discharge_age"": 75, ""discharge_location"": ""REHAB/DISTINCT PART HOSP"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10061,,death,2108-04-03,"{""age"": 76, ""place"": ""hospital""}",
+10064,,birth,2058-04-23,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+10064,111761,visit,2127-03-19T14:39:00,"{""admission_age"": 68, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""SUBDURAL HEMATOMA/S/P FALL"", ""discharge_age"": 68, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10064,,death,2127-03-19,"{""age"": 68, ""place"": ""hospital""}",
+10065,,birth,2111-07-18,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+10065,183314,visit,2189-09-08T07:15:00,"{""admission_age"": 78, ""admission_type"": ""ELECTIVE"", ""admission_location"": ""PHYS REFERRAL/NORMAL DELI"", ""admission_diagnosis"": ""ESOPHAGEAL CANCER/SDA"", ""discharge_age"": 78, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10065,,death,2193-11-06,"{""age"": 82, ""place"": ""hospital""}",
+10067,,birth,2101-06-10,"{""gender"": ""male"", ""ethnicity"": ""other|other""}",
+10067,160442,visit,2130-10-06T01:34:00,"{""admission_age"": 29, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""S/P MOTORCYCLE ACCIDENT"", ""discharge_age"": 29, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10067,,death,2130-10-06,"{""age"": 29, ""place"": ""hospital""}",
+10069,,birth,2146-10-23,"{""gender"": ""female""}",
+10069,146672,visit,2188-02-08T11:15:00,"{""admission_age"": 41, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""SEIZURE"", ""discharge_age"": 41, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10069,,death,2188-02-27,"{""age"": 41, ""place"": ""hospital""}",
+10074,,birth,2081-12-26,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+10074,170119,visit,2167-02-11T22:10:00,"{""admission_age"": 85, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""GASTROINTESTINAL BLEED"", ""discharge_age"": 85, ""discharge_location"": ""HOME"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10074,,death,2167-04-24,"{""age"": 85, ""place"": ""hospital""}",
+10076,,birth,2038-05-10,"{""gender"": ""male"", ""ethnicity"": ""asian""}",
+10076,198503,visit,2107-03-21T21:16:00,"{""admission_age"": 68, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""LUNG CANCER;SHORTNESS OF BREATH"", ""discharge_age"": 68, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10076,,death,2107-03-30,"{""age"": 68, ""place"": ""hospital""}",
+10083,,birth,2110-03-25,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+10083,134993,visit,2192-11-20T04:34:00,"{""admission_age"": 82, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""HYPOTENSION"", ""discharge_age"": 82, ""discharge_location"": ""HOSPICE-HOME"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10083,,death,2192-12-12,"{""age"": 82, ""place"": ""hospital""}",
+10088,,birth,2029-07-09,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+10088,169938,visit,2107-01-04T11:59:00,"{""admission_age"": 77, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""SEPSIS;PNEUMONIA;TELEMETRY"", ""discharge_age"": 77, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10088,168233,visit,2107-01-29T04:00:00,"{""admission_age"": 77, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""CONGESTIVE HEART FAILURE"", ""discharge_age"": 77, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10088,149044,visit,2107-05-12T18:00:00,"{""admission_age"": 77, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""TRANSFER FROM HOSP/EXTRAM"", ""admission_diagnosis"": ""UROSEPSIS"", ""discharge_age"": 77, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10088,,death,2107-07-20,"{""age"": 78, ""place"": ""hospital""}",
+10089,,birth,2046-04-18,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+10089,190301,visit,2132-08-05T18:48:00,"{""admission_age"": 86, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""BASAL GANGLIN BLEED"", ""discharge_age"": 86, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10089,,death,2132-08-08,"{""age"": 86, ""place"": ""hospital""}",
+10090,,birth,2096-02-27,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+10090,176805,visit,2124-01-12T14:26:00,"{""admission_age"": 27, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""OVERDOSE"", ""discharge_age"": 27, ""discharge_location"": ""DISCH-TRAN TO PSYCH HOSP"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10090,,death,2126-04-06,"{""age"": 30, ""place"": ""hospital""}",
+10093,,birth,2053-09-08,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+10093,165393,visit,2141-01-25T08:35:00,"{""admission_age"": 87, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""CRITICAL AORTIC STENOSIS/HYPOTENSION"", ""discharge_age"": 87, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10093,,death,2141-01-26,"{""age"": 87, ""place"": ""hospital""}",
+10094,,birth,1880-02-29,"{""gender"": ""male"", ""ethnicity"": ""black""}",
+10094,168074,visit,2180-02-29T18:54:00,"{""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""HYPOTENSION;TELEMETRY"", ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10094,122928,visit,2180-03-15T22:35:00,"{""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""SEPSIS;TELEMETRY"", ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10094,,death,2180-03-20,"{""place"": ""hospital""}",
+10098,,birth,2150-12-07,"{""gender"": ""female"", ""ethnicity"": ""other|other""}",
+10098,180685,visit,2170-12-02T23:24:00,"{""admission_age"": 19, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""STATUS POST MOTOR VEHICLE ACCIDENT WITH INJURIES"", ""discharge_age"": 19, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10098,,death,2170-12-03,"{""age"": 19, ""place"": ""hospital""}",
+10101,,birth,2055-07-18,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+10101,142539,visit,2128-03-22T17:37:00,"{""admission_age"": 72, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""TACHYPNEA;TELEMETRY"", ""discharge_age"": 72, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10101,,death,2128-03-24,"{""age"": 72, ""place"": ""hospital""}",
+10102,,birth,2035-04-13,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+10102,164869,visit,2105-05-29T18:18:00,"{""admission_age"": 70, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""CLINIC REFERRAL/PREMATURE"", ""admission_diagnosis"": ""CHRONIC MYELOGENOUS LEUKEMIA;TRANSFUSION REACTION"", ""discharge_age"": 70, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10102,,death,2105-06-11,"{""age"": 70, ""place"": ""hospital""}",
+10104,,birth,2050-02-16,"{""gender"": ""female"", ""ethnicity"": ""asian""}",
+10104,177678,visit,2120-08-24T17:39:00,"{""admission_age"": 70, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""HYPONATREMIA;URINARY TRACT INFECTION"", ""discharge_age"": 70, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10104,,death,2125-05-09,"{""age"": 75, ""place"": ""hospital""}",
+10106,,birth,2097-12-16,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+10106,133283,visit,2161-09-14T22:22:00,"{""admission_age"": 63, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""HEADACHE"", ""discharge_age"": 63, ""discharge_location"": ""HOME WITH HOME IV PROVIDR"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10106,,death,2163-09-15,"{""age"": 65, ""place"": ""hospital""}",
+10111,,birth,2097-01-16,"{""gender"": ""female"", ""ethnicity"": ""black""}",
+10111,174739,visit,2180-01-14T18:42:00,"{""admission_age"": 82, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""CONGESTIVE HEART FAILURE"", ""discharge_age"": 83, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10111,,death,2180-02-01,"{""age"": 83, ""place"": ""hospital""}",
+10112,,birth,2069-05-05,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+10112,188574,visit,2148-01-13T22:32:00,"{""admission_age"": 78, ""admission_type"": ""URGENT"", ""admission_location"": ""TRANSFER FROM HOSP/EXTRAM"", ""admission_diagnosis"": ""VF ARREST "", ""discharge_age"": 78, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10112,,death,2148-01-19,"{""age"": 78, ""place"": ""hospital""}",
+10114,,birth,2099-03-17,"{""gender"": ""female""}",
+10114,167957,visit,2171-10-30T19:03:00,"{""admission_age"": 72, ""admission_type"": ""URGENT"", ""admission_location"": ""TRANSFER FROM HOSP/EXTRAM"", ""admission_diagnosis"": ""PULMONARY EDEMA, MI"", ""discharge_age"": 72, ""discharge_location"": ""HOME HEALTH CARE"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10114,,death,2178-05-02,"{""age"": 79, ""place"": ""hospital""}",
+10117,,birth,2072-05-05,"{""gender"": ""female""}",
+10117,187023,visit,2138-06-05T17:23:00,"{""admission_age"": 66, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""FEVER"", ""discharge_age"": 66, ""discharge_location"": ""HOME"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10117,105150,visit,2138-11-09T18:08:00,"{""admission_age"": 66, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""FEVER"", ""discharge_age"": 66, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10117,,death,2138-11-18,"{""age"": 66, ""place"": ""hospital""}",
+10119,,birth,2036-03-10,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+10119,157466,visit,2117-08-05T18:27:00,"{""admission_age"": 81, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""ACUTE CHOLECYSTITIS"", ""discharge_age"": 81, ""discharge_location"": ""REHAB/DISTINCT PART HOSP"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10119,165436,visit,2117-08-21T06:58:00,"{""admission_age"": 81, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""GASTROINTESTINAL BLEED"", ""discharge_age"": 81, ""discharge_location"": ""REHAB/DISTINCT PART HOSP"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10119,,death,2120-09-18,"{""age"": 84, ""place"": ""hospital""}",
+10120,,birth,2088-05-05,"{""gender"": ""male""}",
+10120,193924,visit,2115-05-12T14:52:00,"{""admission_age"": 27, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""TRANSFER FROM HOSP/EXTRAM"", ""admission_diagnosis"": ""LIVER FAILURE"", ""discharge_age"": 27, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10120,,death,2115-05-15,"{""age"": 27, ""place"": ""hospital""}",
+10124,,birth,2108-12-20,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+10124,182664,visit,2192-03-26T15:30:00,"{""admission_age"": 83, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""LEFT HIP FRACTURE"", ""discharge_age"": 83, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10124,170883,visit,2192-04-16T20:57:00,"{""admission_age"": 83, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""CONGESTIVE HEART FAILURE"", ""discharge_age"": 83, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10124,,death,2192-05-15,"{""age"": 83, ""place"": ""hospital""}",
+10126,,birth,2127-06-04,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+10126,160445,visit,2171-07-12T06:02:00,"{""admission_age"": 44, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""PHYS REFERRAL/NORMAL DELI"", ""admission_diagnosis"": ""LIVER FAILURE"", ""discharge_age"": 44, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10126,,death,2171-08-16,"{""age"": 44, ""place"": ""hospital""}",
+10127,,birth,2181-04-19,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+10127,182839,visit,2198-06-28T05:34:00,"{""admission_age"": 17, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""S/P MOTOR VEHICLE ACCIDENT"", ""discharge_age"": 17, ""discharge_location"": ""REHAB/DISTINCT PART HOSP"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10127,,death,2201-11-08,"{""age"": 20, ""place"": ""hospital""}",
+10130,,birth,2109-07-08,"{""gender"": ""male""}",
+10130,156668,visit,2161-01-30T16:26:00,"{""admission_age"": 51, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""ABSCESS"", ""discharge_age"": 51, ""discharge_location"": ""HOME HEALTH CARE"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10130,,death,2161-03-13,"{""age"": 51, ""place"": ""hospital""}",
+10132,,birth,2058-04-23,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+10132,197611,visit,2123-08-23T20:00:00,"{""admission_age"": 65, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""NON SMALL CELL CANCER;HYPOXIA"", ""discharge_age"": 65, ""discharge_location"": ""HOME HEALTH CARE"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+10132,,death,2123-11-06,"{""age"": 65, ""place"": ""hospital""}",
+40124,,birth,2063-07-05,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+40124,126179,visit,2130-02-04T02:26:00,"{""admission_age"": 66, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""SHORTNESS OF BREATH"", ""discharge_age"": 66, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+40124,146893,visit,2130-08-12T05:49:00,"{""admission_age"": 67, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""PNEUMONIA"", ""discharge_age"": 67, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+40124,,death,2130-11-03,"{""age"": 67, ""place"": ""hospital""}",
+40177,,birth,2082-06-27,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+40177,198480,visit,2169-05-06T23:16:00,"{""admission_age"": 86, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""TRANSFER FROM HOSP/EXTRAM"", ""admission_diagnosis"": ""ACUTE CHOLANGITIS"", ""discharge_age"": 86, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+40177,,death,2169-05-12,"{""age"": 86, ""place"": ""hospital""}",
+40204,,birth,2079-08-17,"{""gender"": ""male"", ""ethnicity"": ""black""}",
+40204,175237,visit,2155-12-16T16:20:00,"{""admission_age"": 76, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""FEVER;URINARY TRACT INFECTION"", ""discharge_age"": 76, ""discharge_location"": ""REHAB/DISTINCT PART HOSP"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+40204,,death,2156-02-08,"{""age"": 76, ""place"": ""hospital""}",
+40277,,birth,2070-10-11,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+40277,127703,visit,2151-08-13T02:23:00,"{""admission_age"": 80, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""SYNCOPE;TELEMETRY;INTRACRANIAL HEMORRHAGE"", ""discharge_age"": 80, ""discharge_location"": ""HOME"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+40277,,death,2154-01-22,"{""age"": 83, ""place"": ""hospital""}",
+40286,,birth,2110-04-02,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+40286,109698,visit,2193-10-15T07:15:00,"{""admission_age"": 83, ""admission_type"": ""ELECTIVE"", ""admission_location"": ""PHYS REFERRAL/NORMAL DELI"", ""admission_diagnosis"": ""LEFT HIP OA/SDA"", ""discharge_age"": 83, ""discharge_location"": ""REHAB/DISTINCT PART HOSP"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+40286,,death,2196-10-22,"{""age"": 86, ""place"": ""hospital""}",
+40304,,birth,2086-12-16,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+40304,174997,visit,2163-11-21T18:34:00,"{""admission_age"": 76, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""TRANSFER FROM HOSP/EXTRAM"", ""admission_diagnosis"": ""MEDIASTINAL ADENOPATHY"", ""discharge_age"": 76, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+40304,,death,2165-01-17,"{""age"": 78, ""place"": ""hospital""}",
+40310,,birth,2103-12-05,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+40310,186361,visit,2144-07-11T15:02:00,"{""admission_age"": 40, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""TRANSFER FROM HOSP/EXTRAM"", ""admission_diagnosis"": ""FACIAL NUMBNESS"", ""discharge_age"": 40, ""discharge_location"": ""REHAB/DISTINCT PART HOSP"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+40310,157609,visit,2144-12-24T16:16:00,"{""admission_age"": 41, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""TRANSFER FROM HOSP/EXTRAM"", ""admission_diagnosis"": ""AROMEGLEY;BURKITTS LYMPHOMA"", ""discharge_age"": 41, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+40310,,death,2144-12-31,"{""age"": 41, ""place"": ""hospital""}",
+40456,,birth,2031-08-12,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+40456,161765,visit,2118-10-06T16:25:00,"{""admission_age"": 87, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""PNEUMONIA"", ""discharge_age"": 87, ""discharge_location"": ""HOME"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+40456,,death,2120-08-13,"{""age"": 89, ""place"": ""hospital""}",
+40503,,birth,2097-11-14,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+40503,168803,visit,2186-07-06T19:59:00,"{""admission_age"": 88, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""TRANSFER FROM HOSP/EXTRAM"", ""admission_diagnosis"": ""STEMI;"", ""discharge_age"": 88, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+40503,,death,2186-07-07,"{""age"": 88, ""place"": ""hospital""}",
+40595,,birth,2068-03-04,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+40595,116518,visit,2144-10-15T10:46:00,"{""admission_age"": 76, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""TRANSFER FROM HOSP/EXTRAM"", ""admission_diagnosis"": ""TRACHEAL ESOPHAGEAL FISTULA"", ""discharge_age"": 76, ""discharge_location"": ""LONG TERM CARE HOSPITAL"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+40595,,death,2144-10-31,"{""age"": 76, ""place"": ""hospital""}",
+40601,,birth,2112-01-20,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+40601,182879,visit,2184-08-04T05:44:00,"{""admission_age"": 72, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""SEPSIS"", ""discharge_age"": 72, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+40601,,death,2184-08-26,"{""age"": 72, ""place"": ""hospital""}",
+40612,,birth,2073-08-13,"{""gender"": ""female"", ""ethnicity"": ""hispanic""}",
+40612,104697,visit,2159-11-17T03:28:00,"{""admission_age"": 86, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""CHOLECYSTITIS"", ""discharge_age"": 86, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+40612,,death,2159-11-25,"{""age"": 86, ""place"": ""hospital""}",
+40655,,birth,1844-07-18,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+40655,126002,visit,2144-07-18T19:32:00,"{""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""CELLULITIS"", ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+40655,,death,2145-03-07,"{""place"": ""hospital""}",
+40687,,birth,2073-06-05,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+40687,129273,visit,2155-03-08T02:35:00,"{""admission_age"": 81, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""ABDOMINAL PAIN"", ""discharge_age"": 81, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+40687,,death,2155-03-12,"{""age"": 81, ""place"": ""hospital""}",
+41795,,birth,2096-07-25,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+41795,138132,visit,2145-07-07T01:19:00,"{""admission_age"": 48, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""ASTHMA;CHRONIC OBST PULM DISEASE"", ""discharge_age"": 48, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+41795,118192,visit,2145-09-06T08:52:00,"{""admission_age"": 49, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""ASTHMA;CHRONIC OBST PULM DISEASE"", ""discharge_age"": 49, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+41795,,death,2145-12-06,"{""age"": 49, ""place"": ""hospital""}",
+41914,,birth,2090-11-16,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+41914,101361,visit,2145-12-01T18:13:00,"{""admission_age"": 55, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""TRANSFER FROM HOSP/EXTRAM"", ""admission_diagnosis"": ""ELEVATED LIVER FUNCTIONS;S/P LIVER TRANSPLANT"", ""discharge_age"": 55, ""discharge_location"": ""REHAB/DISTINCT PART HOSP"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+41914,,death,2146-01-25,"{""age"": 55, ""place"": ""hospital""}",
+41976,,birth,2136-07-28,"{""gender"": ""male"", ""ethnicity"": ""hispanic""}",
+41976,125449,visit,2198-10-29T06:54:00,"{""admission_age"": 62, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""PNEUMONIA"", ""discharge_age"": 62, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+41976,173269,visit,2199-01-13T17:13:00,"{""admission_age"": 62, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""HYPOTENSION;UNRESPONSIVE"", ""discharge_age"": 62, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+41976,176016,visit,2199-01-31T22:26:00,"{""admission_age"": 62, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""SEPSIS"", ""discharge_age"": 62, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+41976,172082,visit,2200-03-17T20:32:00,"{""admission_age"": 63, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""PNEUMONIA"", ""discharge_age"": 63, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+41976,152032,visit,2200-06-09T16:14:00,"{""admission_age"": 63, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""PNEUMONIA"", ""discharge_age"": 63, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+41976,130681,visit,2200-10-29T20:46:00,"{""admission_age"": 64, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""CLINIC REFERRAL/PREMATURE"", ""admission_diagnosis"": ""FEVER"", ""discharge_age"": 64, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+41976,180546,visit,2201-05-12T10:49:00,"{""admission_age"": 64, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""CLINIC REFERRAL/PREMATURE"", ""admission_diagnosis"": ""SEPSIS"", ""discharge_age"": 64, ""discharge_location"": ""ICF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+41976,174863,visit,2201-08-10T23:00:00,"{""admission_age"": 65, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""CLINIC REFERRAL/PREMATURE"", ""admission_diagnosis"": ""URINARY TRACT INFECTION;PYELONEPHRITIS"", ""discharge_age"": 65, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+41976,125013,visit,2201-09-28T16:47:00,"{""admission_age"": 65, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""CLINIC REFERRAL/PREMATURE"", ""admission_diagnosis"": ""SEPSIS"", ""discharge_age"": 65, ""discharge_location"": ""LONG TERM CARE HOSPITAL"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+41976,155297,visit,2201-11-16T23:00:00,"{""admission_age"": 65, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""CLINIC REFERRAL/PREMATURE"", ""admission_diagnosis"": ""SEPSIS; UTI"", ""discharge_age"": 65, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+41976,179418,visit,2201-12-31T19:19:00,"{""admission_age"": 65, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""CLINIC REFERRAL/PREMATURE"", ""admission_diagnosis"": ""PNEUMONIA"", ""discharge_age"": 65, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+41976,151798,visit,2202-02-15T19:01:00,"{""admission_age"": 65, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""CLINIC REFERRAL/PREMATURE"", ""admission_diagnosis"": ""UTI/PYELONEPHRITIS"", ""discharge_age"": 65, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+41976,145024,visit,2202-05-01T22:00:00,"{""admission_age"": 65, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""TRANSFER FROM SKILLED NUR"", ""admission_diagnosis"": ""RESPIRATORY DISTRESS"", ""discharge_age"": 65, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+41976,149469,visit,2202-09-16T21:56:00,"{""admission_age"": 66, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""CLINIC REFERRAL/PREMATURE"", ""admission_diagnosis"": ""SEPSIS"", ""discharge_age"": 66, ""discharge_location"": ""ICF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+41976,153826,visit,2202-10-03T01:45:00,"{""admission_age"": 66, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""CLINIC REFERRAL/PREMATURE"", ""admission_diagnosis"": ""SEPSIS"", ""discharge_age"": 66, ""discharge_location"": ""ICF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+41976,,death,2202-12-05,"{""age"": 66, ""place"": ""hospital""}",
+41983,,birth,1851-09-12,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+41983,107689,visit,2151-09-12T17:04:00,"{""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""S/P FALL"", ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+41983,,death,2151-09-15,"{""place"": ""hospital""}",
+42033,,birth,2045-10-07,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+42033,154156,visit,2131-07-26T17:13:00,"{""admission_age"": 85, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""SHORTNESS OF BREATH"", ""discharge_age"": 85, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+42033,,death,2131-07-28,"{""age"": 85, ""place"": ""hospital""}",
+42066,,birth,2061-06-13,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+42066,171628,visit,2112-02-04T14:49:00,"{""admission_age"": 50, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""TRANSFER FROM HOSP/EXTRAM"", ""admission_diagnosis"": ""TRACHEAL STENOSIS"", ""discharge_age"": 50, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+42066,,death,2112-02-11,"{""age"": 50, ""place"": ""hospital""}",
+42075,,birth,2086-02-04,"{""gender"": ""male""}",
+42075,151323,visit,2166-02-12T17:57:00,"{""admission_age"": 80, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""TRANSFER FROM HOSP/EXTRAM"", ""admission_diagnosis"": ""INFERIOR MYOCARDIAL INFARCTION\\CATH"", ""discharge_age"": 80, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+42075,,death,2166-02-26,"{""age"": 80, ""place"": ""hospital""}",
+42135,,birth,2083-09-20,"{""gender"": ""male"", ""ethnicity"": ""asian""}",
+42135,102203,visit,2127-07-23T15:21:00,"{""admission_age"": 43, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""CLINIC REFERRAL/PREMATURE"", ""admission_diagnosis"": ""FAILURE TO THRIVE"", ""discharge_age"": 43, ""discharge_location"": ""HOME"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+42135,117105,visit,2127-10-06T21:00:00,"{""admission_age"": 44, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""HEPATIC ENCEP"", ""discharge_age"": 44, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+42135,,death,2127-10-28,"{""age"": 44, ""place"": ""hospital""}",
+42199,,birth,2044-06-27,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+42199,178513,visit,2117-03-21T12:55:00,"{""admission_age"": 72, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""CHEST PAIN"", ""discharge_age"": 72, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+42199,,death,2117-04-04,"{""age"": 72, ""place"": ""hospital""}",
+42231,,birth,2016-12-05,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+42231,171878,visit,2102-08-29T07:15:00,"{""admission_age"": 85, ""admission_type"": ""ELECTIVE"", ""admission_location"": ""PHYS REFERRAL/NORMAL DELI"", ""admission_diagnosis"": ""RENAL CANCER/SDA"", ""discharge_age"": 85, ""discharge_location"": ""HOME HEALTH CARE"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+42231,,death,2105-05-18,"{""age"": 88, ""place"": ""hospital""}",
+42275,,birth,2058-08-04,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+42275,128293,visit,2135-10-24T20:28:00,"{""admission_age"": 77, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""SHORTNESS OF BREATH"", ""discharge_age"": 77, ""discharge_location"": ""HOME"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+42275,,death,2136-03-26,"{""age"": 77, ""place"": ""hospital""}",
+42281,,birth,2051-03-23,"{""gender"": ""female"", ""ethnicity"": ""hispanic""}",
+42281,195911,visit,2119-10-17T05:58:00,"{""admission_age"": 68, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""UPPER GI BLEED"", ""discharge_age"": 68, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+42281,,death,2119-11-14,"{""age"": 68, ""place"": ""hospital""}",
+42292,,birth,2098-04-29,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+42292,138503,visit,2162-01-16T13:56:00,"{""admission_age"": 63, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""PNEUMONIA/HYPOGLCEMIA/SYNCOPE"", ""discharge_age"": 63, ""discharge_location"": ""HOME"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+42292,,death,2165-01-16,"{""age"": 66, ""place"": ""hospital""}",
+42302,,birth,2074-09-29,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+42302,167754,visit,2160-05-04T14:10:00,"{""admission_age"": 85, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""ASTHMA/COPD FLARE"", ""discharge_age"": 85, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+42302,,death,2160-06-08,"{""age"": 85, ""place"": ""hospital""}",
+42321,,birth,2041-05-16,"{""gender"": ""female"", ""ethnicity"": ""other|other""}",
+42321,114648,visit,2121-12-07T20:49:00,"{""admission_age"": 80, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""TRANSFER FROM HOSP/EXTRAM"", ""admission_diagnosis"": ""FAILURE TO THRIVE"", ""discharge_age"": 80, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+42321,,death,2122-02-28,"{""age"": 80, ""place"": ""hospital""}",
+42346,,birth,2072-12-03,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+42346,180391,visit,2160-12-16T13:47:00,"{""admission_age"": 88, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""PNEUMONIA"", ""discharge_age"": 88, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+42346,175880,visit,2160-12-26T11:45:00,"{""admission_age"": 88, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""VOLVULUS"", ""discharge_age"": 88, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+42346,,death,2160-12-27,"{""age"": 88, ""place"": ""hospital""}",
+42367,,birth,2060-02-12,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+42367,139932,visit,2147-10-03T16:10:00,"{""admission_age"": 87, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""SEIZURE;STATUS EPILEPTICUS"", ""discharge_age"": 87, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+42367,,death,2147-11-04,"{""age"": 87, ""place"": ""hospital""}",
+42412,,birth,2079-01-29,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+42412,114867,visit,2165-12-19T12:19:00,"{""admission_age"": 86, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""HYPOGLYCEMIA"", ""discharge_age"": 86, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+42412,,death,2166-05-30,"{""age"": 87, ""place"": ""hospital""}",
+42430,,birth,2061-12-10,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+42430,100969,visit,2142-11-26T21:20:00,"{""admission_age"": 80, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""CEREBROVASCULAR ACCIDENT"", ""discharge_age"": 80, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+42430,,death,2142-11-30,"{""age"": 80, ""place"": ""hospital""}",
+42458,,birth,1846-07-21,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+42458,159647,visit,2146-07-21T14:45:00,"{""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""PNEUMONIA"", ""discharge_location"": ""HOME"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+42458,,death,2147-09-08,"{""place"": ""hospital""}",
+43735,,birth,2046-07-05,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+43735,112662,visit,2128-11-04T16:05:00,"{""admission_age"": 82, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""HYPOTENSION"", ""discharge_age"": 82, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+43735,,death,2128-11-09,"{""age"": 82, ""place"": ""hospital""}",
+43746,,birth,2029-12-07,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+43746,167181,visit,2110-12-29T18:03:00,"{""admission_age"": 81, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""PHYS REFERRAL/NORMAL DELI"", ""admission_diagnosis"": ""METASTIC MELANOMA;ANEMIA"", ""discharge_age"": 81, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+43746,,death,2111-01-14,"{""age"": 81, ""place"": ""hospital""}",
+43748,,birth,2099-09-02,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+43748,121860,visit,2179-04-17T13:12:00,"{""admission_age"": 79, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""HYPOTENSION, RENAL FAILURE"", ""discharge_age"": 79, ""discharge_location"": ""HOME HEALTH CARE"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+43748,,death,2181-02-27,"{""age"": 81, ""place"": ""hospital""}",
+43779,,birth,2097-01-07,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+43779,186071,visit,2173-11-27T21:56:00,"{""admission_age"": 76, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""ACUTE SUBDURAL HEMATOMA"", ""discharge_age"": 76, ""discharge_location"": ""HOME HEALTH CARE"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+43779,,death,2173-12-24,"{""age"": 76, ""place"": ""hospital""}",
+43798,,birth,2136-07-29,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+43798,130870,visit,2198-06-29T07:15:00,"{""admission_age"": 61, ""admission_type"": ""ELECTIVE"", ""admission_location"": ""PHYS REFERRAL/NORMAL DELI"", ""admission_diagnosis"": ""ESOPHAGEAL CA/SDA"", ""discharge_age"": 62, ""discharge_location"": ""HOME HEALTH CARE"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+43798,,death,2200-12-31,"{""age"": 64, ""place"": ""hospital""}",
+43827,,birth,1876-07-14,"{""gender"": ""female""}",
+43827,149950,visit,2176-07-14T13:24:00,"{""admission_type"": ""EMERGENCY"", ""admission_location"": ""TRANSFER FROM HOSP/EXTRAM"", ""admission_diagnosis"": ""MI CHF"", ""discharge_location"": ""HOME HEALTH CARE"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+43827,,death,2178-12-07,"{""place"": ""hospital""}",
+43870,,birth,2097-05-16,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+43870,142633,visit,2186-02-09T21:32:00,"{""admission_age"": 88, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""TRANSFER FROM HOSP/EXTRAM"", ""admission_diagnosis"": ""STROKE/TIA"", ""discharge_age"": 88, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+43870,,death,2186-02-12,"{""age"": 88, ""place"": ""hospital""}",
+43879,,birth,2051-07-25,"{""gender"": ""female"", ""ethnicity"": ""black""}",
+43879,158100,visit,2106-08-30T15:43:00,"{""admission_age"": 55, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""CLINIC REFERRAL/PREMATURE"", ""admission_diagnosis"": ""PLEURAL EFFUSION"", ""discharge_age"": 55, ""discharge_location"": ""HOME"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+43879,,death,2107-07-13,"{""age"": 55, ""place"": ""hospital""}",
+43881,,birth,2051-03-24,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+43881,172454,visit,2104-09-24T17:31:00,"{""admission_age"": 53, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""ACUTE PULMONARY EMBOLISM"", ""discharge_age"": 53, ""discharge_location"": ""HOME HEALTH CARE"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+43881,167021,visit,2104-10-24T09:44:00,"{""admission_age"": 53, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""UPPER GI BLEED"", ""discharge_age"": 53, ""discharge_location"": ""HOME"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+43881,,death,2105-02-16,"{""age"": 53, ""place"": ""hospital""}",
+43909,,birth,2073-11-22,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+43909,167612,visit,2152-10-09T19:05:00,"{""admission_age"": 78, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""PNEUMONIA;TELEMETRY"", ""discharge_age"": 78, ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+43909,,death,2152-10-09,"{""age"": 78, ""place"": ""hospital""}",
+43927,,birth,2104-02-12,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+43927,110958,visit,2175-10-02T12:30:00,"{""admission_age"": 71, ""admission_type"": ""ELECTIVE"", ""admission_location"": ""PHYS REFERRAL/NORMAL DELI"", ""admission_diagnosis"": ""CORONARY ARTERY DISEASE\\CORONARY ARTERY BYPASS GRAFT /SDA"", ""discharge_age"": 71, ""discharge_location"": ""SNF"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+43927,,death,2176-09-09,"{""age"": 72, ""place"": ""hospital""}",
+44083,,birth,2057-11-15,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+44083,125157,visit,2112-05-04T08:00:00,"{""admission_age"": 54, ""admission_type"": ""ELECTIVE"", ""admission_location"": ""PHYS REFERRAL/NORMAL DELI"", ""admission_diagnosis"": ""ESOPHAGEAL CA/SDA"", ""discharge_age"": 54, ""discharge_location"": ""HOME HEALTH CARE"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+44083,131048,visit,2112-05-22T15:37:00,"{""admission_age"": 54, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""SHORTNESS OF BREATH"", ""discharge_age"": 54, ""discharge_location"": ""HOME HEALTH CARE"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+44083,198330,visit,2112-05-28T15:45:00,"{""admission_age"": 54, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""PERICARDIAL EFFUSION"", ""discharge_age"": 54, ""discharge_location"": ""HOME"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+44083,,death,2114-02-20,"{""age"": 56, ""place"": ""hospital""}",
+44154,,birth,1878-05-14,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+44154,174245,visit,2178-05-14T20:29:00,"{""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""ALTERED MENTAL STATUS"", ""discharge_location"": ""DEAD/EXPIRED"", ""discharge_outcome"": ""death""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+44154,,death,2178-05-15,"{""place"": ""hospital""}",
+44212,,birth,2078-06-16,"{""gender"": ""female"", ""ethnicity"": ""black""}",
+44212,163189,visit,2123-11-24T14:14:00,"{""admission_age"": 45, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""TRANSFER FROM HOSP/EXTRAM"", ""admission_diagnosis"": ""ACUTE RESPIRATORY DISTRESS SYNDROME;ACUTE RENAL FAILURE"", ""discharge_age"": 45, ""discharge_location"": ""REHAB/DISTINCT PART HOSP"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+44212,,death,2124-01-29,"{""age"": 45, ""place"": ""hospital""}",
+44222,,birth,2107-06-27,"{""gender"": ""male"", ""ethnicity"": ""white""}",
+44222,192189,visit,2180-07-19T06:55:00,"{""admission_age"": 73, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""BRADYCARDIA"", ""discharge_age"": 73, ""discharge_location"": ""HOME"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+44222,,death,2182-08-03,"{""age"": 75, ""place"": ""hospital""}",
+44228,,birth,2112-10-22,"{""gender"": ""female"", ""ethnicity"": ""white""}",
+44228,103379,visit,2170-12-15T03:14:00,"{""admission_age"": 58, ""admission_type"": ""EMERGENCY"", ""admission_location"": ""EMERGENCY ROOM ADMIT"", ""admission_diagnosis"": ""CHOLANGITIS"", ""discharge_age"": 58, ""discharge_location"": ""HOME HEALTH CARE"", ""discharge_outcome"": ""survival""}",./preprocessed/demo/visit_level_events/event_chunk_00000.parquet
+44228,,death,2171-04-14,"{""age"": 58, ""place"": ""hospital""}",

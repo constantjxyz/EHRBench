@@ -4,10 +4,10 @@ from config.hf_model_path import get_model_path, ModelNameType
 
 TASK = "prognosis"
 Q_FILE = "debug"
-Q_TYPE = "6choice"
+Q_TYPE = "4choice"
 MODEL_NAME = "llama3-8b"
 MODEL_PATH = get_model_path(MODEL_NAME)
-TaskType = Literal["prognosis", "diagnosis", "treatmetn"]
+TaskType = Literal["prognosis", "diagnosis", "treatment"]
 ChoiceType = Literal["4choice", "5choice", "6choice"]
 
 
@@ -28,7 +28,7 @@ class PipelineConfig:
         self.max_samples: Optional[int] = None
         # versions to evaluate (upper bound; will be clipped by choice count)
         self.run_version: List[int] = [1]
-        self.debug: bool = False
+        self.debug: bool = True
         self.thinking: bool = False
         self.format_polishing: bool=False
         # ===================================================================

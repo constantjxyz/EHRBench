@@ -465,7 +465,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
         formatter_class=argparse.ArgumentDefaultsHelpFormatter,
     )
 
-    p.add_argument("--task", type=str, default=None, choices=["prognosis", "diagnosis", "prescription", "treatment"])
+    p.add_argument("--task", type=str, default=None, choices=["prognosis", "diagnosis", "treatment", "treatment"])
     p.add_argument("--qa_file", type=str, default=None)
     p.add_argument("--result_dir", type=str, default=None)
     p.add_argument("--prefix", type=str, default=None)

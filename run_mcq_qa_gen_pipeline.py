@@ -9,7 +9,7 @@ from collections import Counter, defaultdict
 from config.mcq_qa_gen_config import PipelineConfig, TaskType
 from llm.hf_client import HFClient
 from prompting.runner import run_instruction_prompt
-from prompting.prompts.mcq_qa_gen_prompt import PROGNOSIS_MCQ_QUESTION_GEN_PROMPT, DIAGNOSIS_MCQ_QUESTION_GEN_PROMPT, PRESCRIPTION_MCQ_QUESTION_GEN_PROMPT
+from prompting.prompts.mcq_qa_gen_prompt import PROGNOSIS_MCQ_QUESTION_GEN_PROMPT, DIAGNOSIS_MCQ_QUESTION_GEN_PROMPT, TREATMENT_MCQ_QUESTION_GEN_PROMPT
 from utils.common import banner, log, write_jsonl, stable_seed
 from utils.parse.parse_mcq import MCQRecord, build_choice_perms, build_distractor_types, apply_perm, safe_parse_questions
 
@@ -86,7 +86,7 @@ def generate_question_versions(
             f"CONTEXT: At the current visit, the patient's clinical diagnoses include {sample_context}. \n"
             f"{question_text}"
         )
-    elif task == "prescription":
+    elif task == "treatment":
         # question_text = "QUESTION: Given the clinical context summarized above, which treatment is most likely to be prescribed during this visit?"
         question_text = "QUESTION: Given the clinical context summarized above, which treatment is most likely to be prescribed during this visit?"
         input_text = (
@@ -157,7 +157,7 @@ def process_base_question(
             return []
 
         rel = relation_map[relation_id]
-        if cfg.task == "prescription":
+        if cfg.task == "treatment":
             sample_context = "; ".join(context_events + [rel["entity_2"]])
         else:
             sample_context = "; ".join(context_events + [rel["entity_1"]])
@@ -281,8 +281,8 @@ def run_pipeline(cfg: PipelineConfig) -> None:
         instruction = PROGNOSIS_MCQ_QUESTION_GEN_PROMPT
     elif cfg.task == "diagnosis":
         instruction = DIAGNOSIS_MCQ_QUESTION_GEN_PROMPT
-    elif cfg.task == "prescription":
-        instruction = PRESCRIPTION_MCQ_QUESTION_GEN_PROMPT
+    elif cfg.task == "treatment":
+        instruction = TREATMENT_MCQ_QUESTION_GEN_PROMPT
     else:
         raise ValueError(f"Task type error: {cfg.task}.")
     for i, sample in enumerate(samples):
@@ -337,7 +337,7 @@ def run_pipeline(cfg: PipelineConfig) -> None:
 def parse_args():
     p = argparse.ArgumentParser(description="MCQ QA Generation Pipeline")
     p.add_argument("--debug", action="store_true")
-    p.add_argument("--task", choices=["prognosis", "diagnosis", "prescription"])
+    p.add_argument("--task", choices=["prognosis", "diagnosis", "treatment"])
     p.add_argument("--start", type=int)
     p.add_argument("--end", type=int)
     p.add_argument("--max_samples", type=int)
