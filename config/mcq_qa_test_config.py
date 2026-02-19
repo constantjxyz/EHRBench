@@ -28,7 +28,7 @@ class PipelineConfig:
         self.max_samples: Optional[int] = None
         # versions to evaluate (upper bound; will be clipped by choice count)
         self.run_version: List[int] = [1]
-        self.debug: bool = True
+        self.debug: bool = False
         self.thinking: bool = False
         self.format_polishing: bool=False
         # ===================================================================
@@ -43,7 +43,7 @@ class PipelineConfig:
         # Model / decoding
         # ===================================================================
         self.model_path: str = MODEL_PATH
-        self.max_new_tokens: int = 256
+        self.max_new_tokens: int = 128
         self.stop_words: List[str] = ["}\n```"]
         # self.stop_words: List[str] = []
         self.do_sample: bool = False

@@ -1,6 +1,6 @@
-# EHRBench (EHR-LLM-KB Clinical Decision Benchmark)
+# EHRBench
 
-**EHRBench** is a code repo for **constructing** and **evaluating** an EHR-grounded benchmark for large language model (LLM)-based **clinical decision making (CDM)**.
+**EHRBench** is a repository for **constructing** and **evaluating** an EHR-grounded benchmark for large language model (LLM)-based **clinical decision making (CDM)**.
 
 EHRBench is designed to be both **scalable** and **reliable**. It uses an **EHR → LLM → knowledge base (KB)** interaction pipeline that:
 
@@ -13,10 +13,10 @@ Using this pipeline, the benchmark contains **960,067** QA items spanning three 
 - **Treatment** (in-encounter treatment selection)
 - **Prognosis** (next-encounter outcome prediction)
 
-The toolkit supports:
+This repo supports:
 - template generation (relation extraction → KB verification/enrichment → template completion/filtering)
-- MCQ generation (4/5/6-choice) + MCQ evaluation
-- open-ended QA generation + open-ended evaluation (ROUGE / optional BERTScore)
+- MCQ generation (4/5/6-choice) and MCQ evaluation
+- open-ended QA generation and open-ended evaluation (ROUGE / optional BERTScore)
 
 ---
 
@@ -24,7 +24,7 @@ The toolkit supports:
 ## Figures
 
 ### Figure 1: EHRBench Overview
-<img src="assets/figure1.png" alt="EHRBench overview" width="700"/>
+<img src="assets/figure1.png" alt="EHRBench overview" width="500"/>
 
 ### Figure 2: End-to-end Construction Pipeline
 <img src="assets/figure2.png" alt="EHRBench construction pipeline" width="900"/>
@@ -32,9 +32,9 @@ The toolkit supports:
 
 ---
 
-## Important: data in this GitHub repo
+## Important: data in this repository
 
-This GitHub repository only includes a **demo dataset** for quick testing:
+This repository only includes a **demo dataset** for quick testing:
 
 - `demo_qa_dataset/` contains **demo QA files**
 - **each JSONL/CSV file contains 10 QA items** (10 lines / rows)
@@ -142,11 +142,16 @@ python run_azure_mcq_qa_test.py   --task diagnosis   --qa_file demo_qa_dataset/m
 
 ---
 
-## Reproducing the benchmark construction (from raw EHR + KB resources)
+## Reproducing benchmark construction (from raw EHR + KB resources)
 
-Template generation and full benchmark construction require access to:
-- preprocessed encounter-level EHR events
-- KB resources (e.g., UMLS concept linking, SemMedDB evidence) and any local indices/files your configuration expects
+Template generation and full benchmark construction require access to the following.
+- preprocessed encounter-level EHR events from:
+  - MIMIC-III: https://physionet.org/content/mimiciii/1.4/
+  - MIMIC-IV: https://physionet.org/content/mimiciv/3.1/
+  - PROMOTE: private dataset
+- KB resources (e.g., UMLS concept linking, SemMedDB evidence), plus any local indices/files expected by your configuration:
+  - UMLS API docs: https://documentation.uts.nlm.nih.gov/rest/home.html
+  - SemMedDB download: https://lhncbc.nlm.nih.gov/temp/SemRep_SemMedDB_SKR/SemMedDB_download.html
 
 Start from the configuration files in `config/` and run:
 
